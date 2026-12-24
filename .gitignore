@@ -1,11 +1,6 @@
-*.exe
-*.out
-*.app
-
+lab08/build/
 *.o
-*.obj
 *.i
-*.s
-
-.vscode/
-.idea/
+*.bin
+lab08/devicedb
+lab08/devicedb.exe
