@@ -1,6 +1,7 @@
 #ifndef LAB08_SERVER_H
 #define LAB08_SERVER_H
 
+#include "config.h"
 #include <stddef.h>
 
 typedef struct {
